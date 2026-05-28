@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang=""en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrew Rowe Website!</title>
+    <link rel="stylesheet" href="style.css">    
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html"> Andrew Rowe </a></li>
+                <li><a href="https://www.instagram.com/andoorowe?igsh=MXdyeGZtN3Y4NDE5Zg%3D%3D&utm_source=qr"> Instagram </a></li>
+                <li><a href="#my-work"> My Work </a></li>
+                <li><a href="https://www.linkedin.com/in/andrew-rowe-086a471b4/"> LinkedIn </a></li>
+                <li><a href="#" onclick="openModal('contact')"> Contact </a></li>
+            </ul>
+        </nav>
+        <div class="flex-container">
+            <img height="400px" width="300px" src="images/Vacation-charlie.webp">
+            <div class="text-container">
+             <h1>A Better Tomorrow Starts Today!</h1>
+             <p>I'm Andrew, a <strong>Computer Science Bachelor</strong> with no <strong> Job!</strong> With most entry level jobs requiring crazy levels of experience to even be considered, I've decided that instead of complaining about how bad the job market is I'm going to take action and do a bunch of projects to be the best I can be. Feel free to follow along my journey by following my socials! </p>   
+            <a href="https://www.instagram.com/andoorowe?igsh=MXdyeGZtN3Y4NDE5Zg%3D%3D&utm_source=qr" class = "cta-button">Follow me on Instagram</a>
+            <a href="#my-work" class = "cta-button secondary"> See My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <div id="contact-Modal" class ="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('contact-Modal')">&times;</span>
+                <h2> Contact Info </h2>
+                <p>Email: <strong>Myarowe2907@gmail.com</strong></p>
+            </div>
+        </div>
+
+    <section>
+        <div class="flex-container">
+            <div class="text-container">
+                <h2>About Me</h2>
+                <p>Graduated from Florida Polytechnic University with a <strong>Bachelor's of Computer Science</strong> with a concentration in Game Development and Simulation</p>
+                <p><strong>Strong fundementals</strong> in Object Oriented Programming, Networking, and Game Design/Development</p>
+            </div>
+            <img height="400px" width = "350px" src="images/Andrew-Grad-Wojack.jpeg">
+        </div>
+    </section>
+
+    <section id="my-work">
+        <h2>Some of my projects</h2>
+        <div class="grid-container">
+            <video width="100%" height="100%" data-modal = "medic" onclick="openModal(this.dataset.modal)" style="grid-area: img-1" autoplay loop muted >
+                <source src="Images/Medic-AI-Video.mp4" type="video/mp4">
+            </video>
+            <img style="grid-area: img-2" src="Images/BoomSplodeyWebsitePic.jpg" alt = "boomsplodey" class="BSImage" onclick="openModal(this.alt)">
+            <img style="grid-area: img-3" src="Images/SystemOverloadGif.gif" alt = "systemoverload" onclick="openModal(this.alt)">
+            <img style="grid-area: img-4" src="Images/thiswebsite.jpg" alt = "thiswebsite" onclick="openModal(this.alt)">
+            <!--
+            Template for aditional work to be added, just to note you will need to update the style grid container to add more than 5
+            <img style="grid-area: img-5" src="">
+            -->
+        </div>
+        <!-- Popup for when you click on Images-->
+         <div id="medic-Modal" class = "modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('medic-Modal')">&times;</span>
+                <h2> AI Driven Specialist Matching Platform for Diagnosed Patients </h2>
+                <p>Here is my <strong>Senior Capstone </strong> project from Florida Polytechnic University sponsored by Lakeland Regional Health</p>
+                <p>Along with seven collegues we set out to create a system that can take a search query such as "Im looking for an appendectomy in Tampa" and return the best doctor.</p>
+                <p>My contributions to this project include creating training data, designing implementing and updating the Surgeons Database, and creating a dynamic database query generator based off of output from our machine learning model</p>
+                <p> </p>
+            </div>
+         </div>
+        <div id="boomsplodey-Modal" class ="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('boomsplodey-Modal')">&times;</span>
+                <h2> Boom Splodey </h2>
+                <p>Boom Splodey is a Multiplayer game developed by Andrew Rowe, Joseph Elibri, and Alejandro Rivera as part of our senior Game Design and Development class.</p>
+                <p>Boom Splodey is a multiplayer battle royal where you shoot big guns with even bigger booms. These guns pack a punch so be careful of the knockback!</p>
+                <p>This project was created using Godot and features a host client multiplayer set up for up to 4 players and won 3rd place at the Florida Poly Spring Game Expo</p>
+                <a href="https://www.youtube.com/watch?v=uqmJJO8zScw" class = "cta-button"> Boom Splodey Promo Video </a>
+            </div>
+        </div>
+        <div id="systemoverload-Modal" class ="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('systemoverload-Modal')">&times;</span>
+                <h2> 5y5tem Ov3rload </h2>
+                <p>System Overload is a Horde based Rogue-Like shooter game developed by Andrew Rowe, Joseph Elibri, Viktor Johansen and Alejandro Rivera as part of the Spring 2026 Respawn Game Jam.</p>
+                <p>In system Overload you play as a blue spaceman forcing robots to explode and cause chain reactions, as time goes on you will become stronger but so will the enemies!</p>
+                <p>This project was created using Godot and features a cute pixel art style created by me as well as fun game mechanics and an infinite play area.</p>
+                <a href="https://cocoanutt.itch.io/0v3rl0ad3d" class = "cta-button"> 5y5t3m Overload Itch Page </a>
+            </div>
+        </div>
+
+        <div id="thiswebsite-Modal" class ="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('thiswebsite-Modal')">&times;</span>
+                <h2> Kicking Things Off! </h2>
+                <p>After getting hit with the grim reality of the CS job market I felt defeated to say the least. Through college I met many amazing people with great coding abilities but hearing that very few of them including myself couldn't even get as much as an interview was incredibly discouraging.</p>
+                <p>I thought about it, and while I could just give up on my dream and work a normal nine to five. I figured I wanted to put my skills to use and actually do some personal projects to show off to recruiters in the future.</p>
+                <p>This project will be the first of many In a series I will title "Minimum Experience Required", Where I will work on solo projects to keep my skills sharp and hopefully inspire others to not give up on what they went to school for!</p>
+                <a href="" class = "cta-button"> Watch the Video! </a>
+            </div>
+        </div>
+    </section>
+</body>
+
+
+<script>
+    function openModal(id){
+        id = id+"-Modal";
+        document.getElementById(id).style.display = "flex";
+    }
+    function closeModal(id){
+        document.getElementById(id).style.display = "none"
+    }
+</script>
+</html>
